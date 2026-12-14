@@ -67,7 +67,7 @@ func getPaginatedListResource[T any](ctx context.Context, c *clientImpl,
 			return nil, 0, err
 		}
 		result = append(result, presult...)
-		return pginfo, uint64(len(result)), nil
+		return pginfo, uint64(len(presult)), nil
 	})
 	if err != nil {
 		return nil, nil, err
